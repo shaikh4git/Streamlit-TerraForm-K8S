@@ -250,19 +250,20 @@ PROJECTS = [
         ],
         "module": "projects.project1_rbac_chatbot"
     },
+
     {
         "id": "project2",
-        "title": "AI/ML and MLOps Platform",
-        "description": "End-to-end machine learning and MLOps implementation.",
-        "technologies": ["Python", "MLflow", "Docker", "Kubernetes"],
-        "module": "projects.project2_ai_mlops"
-    },
-    {
-        "id": "project3",
         "title": "DevSecOps Automation Platform",
         "description": "Enterprise DevSecOps & Terraform-Based Kubernetes Deployment Platform.",
         "technologies": ["Jenkins", "Terraform", "Ansible", "Gitleaks","SonarQube","Dependency Check","Docker","Kubernetes","Trivvy Scan"],
-        "module": "projects.project3_devops_platform"
+        "module": "projects.project2_devops_platform"
+    },
+    {
+        "id": "project3",
+        "title": "AI/ML and MLOps Platform",
+        "description": "End-to-end machine learning and MLOps implementation.",
+        "technologies": ["Python", "MLflow", "Docker", "Kubernetes"],
+        "module": "projects.project3_ai_mlops"
     }
 ]
 # ------------------------------------------------------------

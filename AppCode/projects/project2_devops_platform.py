@@ -97,14 +97,9 @@ def render():
         st.code("""
 Streamlit-Repo/
 ├── ansible/
-│   ├── staging_blugren.yaml
-│   ├── staging_canary.yaml
-│   └── staging_std.yaml
+│   └── staging.yaml
 ├── app.py
 ├── Dockerfile
-├── JenkinsBluegreen
-├── JenkinsCanary
-├── JenkinsSTD
 ├── requirements.txt
 └── tests/
     └── test_app.py

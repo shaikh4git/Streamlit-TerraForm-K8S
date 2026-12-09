@@ -303,7 +303,7 @@ scripts/
     st.code("""
 ansible-playbook \\
     -i localhost, \\
-    AppCode/ansible/staging_canary.yaml \\
+    AppCode/ansible/staging.yaml \\
     -e "image_repo=$IMAGE_REPO" \\
     -e "image_tag=$IMAGE_TAG"
 """, language="bash")

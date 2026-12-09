@@ -83,11 +83,11 @@ def render():
     # REPOSITORY ARCHITECTURE
     # --------------------------------------------------
 
-    st.header("📂 3. Source Code & Repository Architecture")
+    st.header("📂 Source Code & Repository Architecture")
 
     tab1, tab2 = st.tabs([
         "Application & CI/CD Repository",
-        "Kubernetes Infrastructure"
+        "Kubernetes Infrastructure via Terraform"
     ])
 
     with tab1:
@@ -117,7 +117,7 @@ Streamlit-Repo/
 
     with tab2:
 
-        st.markdown("### Terraform & Kubernetes")
+        st.markdown("### Terraform - Installing Microservices on Kubernetes cluster")
 
         st.code("""
 terraform/

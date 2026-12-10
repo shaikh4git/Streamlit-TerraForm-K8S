@@ -834,16 +834,15 @@ Monitoring & Retraining
 # ------------------------------------------------------------
 
 elif page == "🎓 Photo Gallery":
-    st.title("🎓 MS Data Science Graduation Day")
-    st.subheader("Saint Peter's University")
-    st.caption("17 May 2024 | New Jersey, USA")
+    st.title("🎓 Memorable photos in the US and Malaysia")
+    st.caption("September 2022 - October 2024 | New Jersey, USA & Kuala Lumpur, Malaysia")
+
 
     st.markdown("""
-    ### A Memorable Academic Milestone
+    ### A Memorable Academic and Professional Milestone
 
-    Completing my Master's degree in Data Science at Saint Peter's
-    University was an important milestone in my academic and
-    professional journey.
+    Earning my Master’s degree in the United States was a dream come true. My time at Saint Peter’s 
+    University marked a significant milestone in both my academic and professional journey.
 
     My studies strengthened my knowledge of Python programming,
     data science and analytics, machine learning, data engineering,

@@ -862,7 +862,7 @@ elif page == "🎓 Graduation Photos":
                 with column:
                     st.image(
                         str(photo),
-                        caption=f"{photo.stem.replace('-', ' ').title()}",
+                        caption=f"{photo.stem.title()}",
                         use_container_width=True,
                     )
 

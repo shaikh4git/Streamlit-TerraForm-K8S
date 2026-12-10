@@ -287,7 +287,7 @@ with st.sidebar:
             "📈 Monitoring",
             "🤖 AI & MLOps Lab",
             "📁 Projects",
-            "🎓 Graduation Photos",
+            "🎓 Photo Gallery",
             "🏢 Companies & Clients",
             "👨‍💻 About Shaikh S Huda",
             "📥 Reports",
@@ -833,7 +833,7 @@ Monitoring & Retraining
 # GRADUATION PHOTOS
 # ------------------------------------------------------------
 
-elif page == "🎓 Graduation Photos":
+elif page == "🎓 Photo Gallery":
     st.title("🎓 MS Data Science Graduation Day")
     st.subheader("Saint Peter's University")
     st.caption("17 May 2024 | New Jersey, USA")
@@ -862,7 +862,7 @@ elif page == "🎓 Graduation Photos":
                 with column:
                     st.image(
                         str(photo),
-                        caption=f"{photo.stem.title()}",
+                        caption=photo.stem,
                         use_container_width=True,
                     )
 

@@ -308,7 +308,7 @@ PROJECTS = [
         "Health Checks",
         "API Integration"
     ],
-    "module": "projects.project3_kubeai_enterprise"
+    "module": "projects.project3_ai_mlops"
     }
 ]
 # ------------------------------------------------------------

@@ -84,36 +84,27 @@ def render():
 
     st.markdown("### Technology Stack")
 
-    
-col1, col2, col3 = st.columns(3)
+    col1, col2, col3 = st.columns(3)
 
-with col1:
-    st.markdown("##### Frontend & Backend")
-    st.divider()
-    st.write("- Streamlit")
-    st.write("- FastAPI")
-    st.write("- Python")
+    with col1:
+        st.markdown("**Frontend & Backend**")
+        st.write("- Streamlit")
+        st.write("- FastAPI")
+        st.write("- Python")
 
-with col2:
-    st.markdown("##### AI & Data")
-    st.divider()
-    st.write("- Qwen2.5-3B-Instruct")
-    st.write("- MLX / vLLM")
-    st.write("- Sentence Transformers")
-    st.write("- RAG")
-    st.write("- Qdrant")
-    st.write("- PostgreSQL")
+    with col2:
+        st.markdown("**AI & Data**")
+        st.write("- Qwen2.5")
+        st.write("- Sentence Transformers")
+        st.write("- Qdrant")
+        st.write("- PostgreSQL")
 
-with col3:
-    st.markdown("##### Infrastructure")
-    st.divider()
-    st.write("- Docker")
-    st.write("- Kubernetes")
-    st.write("- StatefulSets & Deployments")
-    st.write("- Gateway API")
-    st.write("- HTTPRoute")
-    st.write("- Traefik")
-
+    with col3:
+        st.markdown("**Infrastructure**")
+        st.write("- Docker")
+        st.write("- Kubernetes")
+        st.write("- Gateway API")
+        st.write("- Traefik")
 
     st.divider()
 

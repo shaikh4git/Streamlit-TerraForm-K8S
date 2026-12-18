@@ -259,7 +259,7 @@ PROJECTS = [
         "module": "projects.project2_devops_platform"
     },
 
-{
+    {
     "id": "project3",
     "title": "KubeAI Enterprise – RAG-Based AI Platform",
     "description": "Enterprise Kubernetes-Based AI Knowledge Assistant featuring Retrieval-Augmented Generation (RAG), document processing, semantic vector search, persistent conversation history, and locally hosted LLM inference.",
@@ -309,7 +309,8 @@ PROJECTS = [
         "API Integration"
     ],
     "module": "projects.project3_kubeai_enterprise"
-}
+    }
+]
 # ------------------------------------------------------------
 # Sidebar
 # ------------------------------------------------------------

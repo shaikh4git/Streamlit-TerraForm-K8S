@@ -258,13 +258,42 @@ PROJECTS = [
         "technologies": ["Jenkins", "Terraform", "Ansible", "Gitleaks","SonarQube","Dependency Check","Docker","Kubernetes","Trivvy Scan"],
         "module": "projects.project2_devops_platform"
     },
-    {
-        "id": "project3",
-        "title": "AI/ML and MLOps Platform",
-        "description": "End-to-end machine learning and MLOps implementation.",
-        "technologies": ["Python", "MLflow", "Docker", "Kubernetes"],
-        "module": "projects.project3_ai_mlops"
-    }
+
+{
+    "id": "project3",
+    "title": "KubeAI Enterprise – Kubernetes-Based RAG & AI Platform",
+    "description": (
+        "Designed and implemented an end-to-end enterprise AI knowledge "
+        "assistant using Retrieval-Augmented Generation (RAG). Built a "
+        "Streamlit frontend and FastAPI backend deployed on Kubernetes, "
+        "with PostgreSQL for document metadata and persistent chat history, "
+        "Qdrant for vector storage and semantic retrieval, and Sentence "
+        "Transformers for embedding generation. Integrated a locally hosted "
+        "Qwen2.5-3B-Instruct model through an OpenAI-compatible vLLM/MLX "
+        "inference endpoint. Implemented document ingestion, text extraction, "
+        "chunking, embedding, similarity search, contextual answer generation, "
+        "conversation management, and source references. Exposed the frontend "
+        "through Kubernetes Gateway API and Traefik."
+    ),
+    "technologies": [
+        "Python",
+        "Streamlit",
+        "FastAPI",
+        "Kubernetes",
+        "Docker",
+        "PostgreSQL",
+        "Qdrant",
+        "RAG",
+        "Sentence Transformers",
+        "vLLM",
+        "MLX",
+        "Qwen2.5-3B",
+        "Gateway API",
+        "Traefik"
+    ],
+    "module": "projects.project3_kubeai_enterprise"
+}
+
 ]
 # ------------------------------------------------------------
 # Sidebar

@@ -261,20 +261,8 @@ PROJECTS = [
 
 {
     "id": "project3",
-    "title": "KubeAI Enterprise – Kubernetes-Based RAG & AI Platform",
-    "description": (
-        "Designed and implemented an end-to-end enterprise AI knowledge "
-        "assistant using Retrieval-Augmented Generation (RAG). Built a "
-        "Streamlit frontend and FastAPI backend deployed on Kubernetes, "
-        "with PostgreSQL for document metadata and persistent chat history, "
-        "Qdrant for vector storage and semantic retrieval, and Sentence "
-        "Transformers for embedding generation. Integrated a locally hosted "
-        "Qwen2.5-3B-Instruct model through an OpenAI-compatible vLLM/MLX "
-        "inference endpoint. Implemented document ingestion, text extraction, "
-        "chunking, embedding, similarity search, contextual answer generation, "
-        "conversation management, and source references. Exposed the frontend "
-        "through Kubernetes Gateway API and Traefik."
-    ),
+    "title": "KubeAI Enterprise – RAG-Based AI Platform",
+    "description": "Enterprise Kubernetes-Based AI Knowledge Assistant featuring Retrieval-Augmented Generation (RAG), document processing, semantic vector search, persistent conversation history, and locally hosted LLM inference.",
     "technologies": [
         "Python",
         "Streamlit",
@@ -285,16 +273,43 @@ PROJECTS = [
         "Qdrant",
         "RAG",
         "Sentence Transformers",
+        "Hugging Face",
         "vLLM",
+        "vLLM-Metal",
         "MLX",
-        "Qwen2.5-3B",
+        "MLX-LM",
+        "Qwen2.5-3B-Instruct",
+        "OpenAI API",
+        "OpenAI Python SDK",
+        "REST API",
+        "Vector Database",
+        "Semantic Search",
+        "Embeddings",
+        "Document Processing",
+        "PDF",
+        "DOCX",
+        "Markdown",
+        "Text Chunking",
+        "Docker Compose",
+        "Kubernetes StatefulSets",
+        "Kubernetes Deployments",
+        "Kubernetes Services",
+        "Kubernetes ConfigMaps",
+        "Kubernetes Secrets",
         "Gateway API",
-        "Traefik"
+        "HTTPRoute",
+        "Traefik",
+        "Persistent Volumes",
+        "Persistent Volume Claims",
+        "Python Virtual Environments",
+        "macOS",
+        "Apple Silicon",
+        "Docker Desktop",
+        "Health Checks",
+        "API Integration"
     ],
     "module": "projects.project3_kubeai_enterprise"
 }
-
-]
 # ------------------------------------------------------------
 # Sidebar
 # ------------------------------------------------------------

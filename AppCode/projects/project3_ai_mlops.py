@@ -87,20 +87,20 @@ def render():
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.markdown("####Frontend & Backend")
+        st.markdown("#### Frontend & Backend")
         st.write("- Streamlit")
         st.write("- FastAPI")
         st.write("- Python")
 
     with col2:
-        st.markdown("####AI & Data")
+        st.markdown("#### AI & Data")
         st.write("- Qwen2.5")
         st.write("- Sentence Transformers")
         st.write("- Qdrant")
         st.write("- PostgreSQL")
 
     with col3:
-        st.markdown("####Infrastructure")
+        st.markdown("#### Infrastructure")
         st.write("- Docker")
         st.write("- Kubernetes")
         st.write("- Gateway API")
